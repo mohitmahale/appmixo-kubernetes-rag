@@ -339,5 +339,4 @@ The final implementation, integration, and testing were performed as part of thi
 **Mohit Mahale**
 
 GitHub: [https://github.com/mohitmahale](https://github.com/mohitmahale)
-#   a p p m i x o - k u b e r n e t e s - r a g  
- 
+#
