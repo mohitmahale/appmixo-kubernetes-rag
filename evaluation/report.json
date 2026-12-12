@@ -1,0 +1,380 @@
+{
+    "total_questions": 14,
+    "in_scope_questions": 10,
+    "out_of_scope_questions": 4,
+    "retrieval_accuracy": 90.0,
+    "answer_rate": 80.0,
+    "answer_quality_accuracy": 80.0,
+    "refusal_accuracy": 100.0,
+    "passed": 11,
+    "failed": 3,
+    "errors": 0,
+    "overall_accuracy": 78.57,
+    "keyword_threshold": 0.6,
+    "results": [
+        {
+            "id": 1,
+            "question": "What is a Kubernetes Pod?",
+            "expected_in_scope": true,
+            "actual_refused": false,
+            "retrieval_source_found": true,
+            "matched_keywords": [
+                "smallest",
+                "deployable",
+                "container"
+            ],
+            "keyword_score": 1.0,
+            "keyword_pass": true,
+            "passed": true,
+            "failure_reasons": [],
+            "answer": "Pods are the smallest deployable units of computing that you can create and manage in Kubernetes. A Pod consists of a group of one or more containers with shared storage, network resources, and a specification for running them. Its contents are always co-located, co-scheduled, and run in a shared context that models an application-specific logical host. Additionally, a Pod can contain init containers that run during startup or ephemeral containers for debugging. Kubernetes manages Pods rather than managing containers directly in both single-container and multi-container use cases.",
+            "sources": [
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/workloads/pods",
+                    "section": "Pods"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/workloads/pods",
+                    "section": "Note:"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/workloads/pods",
+                    "section": "Static Pods"
+                }
+            ],
+            "error": null
+        },
+        {
+            "id": 2,
+            "question": "What is a Kubernetes Deployment?",
+            "expected_in_scope": true,
+            "actual_refused": false,
+            "retrieval_source_found": true,
+            "matched_keywords": [
+                "Deployment",
+                "ReplicaSet",
+                "Pods"
+            ],
+            "keyword_score": 1.0,
+            "keyword_pass": true,
+            "passed": true,
+            "failure_reasons": [],
+            "answer": "A Kubernetes Deployment manages a set of Pods to run an application workload that usually does not maintain state. It provides declarative updates for both Pods and ReplicaSets. You describe a desired state in a Deployment, and the Deployment Controller changes the actual state to match it at a controlled rate. You can use Deployments to create new ReplicaSets or to remove existing Deployments and adopt their resources.",
+            "sources": [
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+                    "section": "Deployments"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+                    "section": "Canary Deployment"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/workloads/controllers/deployment",
+                    "section": "Note:"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/services-networking",
+                    "section": "Services, Load Balancing, and Networking"
+                }
+            ],
+            "error": null
+        },
+        {
+            "id": 3,
+            "question": "What is a Kubernetes Service?",
+            "expected_in_scope": true,
+            "actual_refused": false,
+            "retrieval_source_found": true,
+            "matched_keywords": [
+                "Pods",
+                "EndpointSlice"
+            ],
+            "keyword_score": 0.67,
+            "keyword_pass": true,
+            "passed": true,
+            "failure_reasons": [],
+            "answer": "A Service is an object in Kubernetes that you can create, view, or modify using the API. It provides an IP address or hostname for a service implemented by one or more backend pods, where those individual pods can change over time. Kubernetes automatically manages EndpointSlice objects to give information about the pods currently backing a Service. A service proxy monitors these objects and programs the data plane to route traffic to the backends. You can also use the Gateway API or Ingress to make Services accessible to clients outside the cluster.",
+            "sources": [
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/services-networking",
+                    "section": "Services, Load Balancing, and Networking"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/services-networking/service",
+                    "section": "External IPs"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/services-networking/service",
+                    "section": "Cloud-native service discovery"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/workloads",
+                    "section": "What's next"
+                }
+            ],
+            "error": null
+        },
+        {
+            "id": 4,
+            "question": "What is a ConfigMap used for?",
+            "expected_in_scope": true,
+            "actual_refused": false,
+            "retrieval_source_found": true,
+            "matched_keywords": [
+                "configuration",
+                "key-value",
+                "non-confidential"
+            ],
+            "keyword_score": 1.0,
+            "keyword_pass": true,
+            "passed": true,
+            "failure_reasons": [],
+            "answer": "A ConfigMap is an API object used to store non-confidential data in key-value pairs. It allows you to separate configuration data from your application code and container images. This decoupling makes your applications easily portable and helps you manage environment-specific configurations. Pods can consume ConfigMaps as environment variables, command-line arguments, or configuration files in a volume. Additionally, other parts of the system like addons or operators can use ConfigMaps to adjust their behavior.",
+            "sources": [
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/configuration/configmap",
+                    "section": "ConfigMaps"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/configuration/configmap",
+                    "section": "Note:"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/configuration/configmap",
+                    "section": "Using ConfigMaps"
+                }
+            ],
+            "error": null
+        },
+        {
+            "id": 5,
+            "question": "What is a Kubernetes Secret?",
+            "expected_in_scope": true,
+            "actual_refused": false,
+            "retrieval_source_found": true,
+            "matched_keywords": [
+                "sensitive",
+                "data",
+                "Secret"
+            ],
+            "keyword_score": 1.0,
+            "keyword_pass": true,
+            "passed": true,
+            "failure_reasons": [],
+            "answer": "A Kubernetes Secret is an object that holds a small amount of sensitive data, such as a password, token, or key. It allows you to avoid including confidential data directly in your application code, Pod specifications, or container images. Secrets are similar to ConfigMaps, but they are specifically designed to hold confidential data. Because they can be created independently of the Pods that use them, there is less risk of exposure during the workflow.",
+            "sources": [
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/configuration/secret",
+                    "section": "Caution:"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/configuration/secret",
+                    "section": "Note:"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/configuration/secret",
+                    "section": "Uses for Secrets"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/configuration/secret",
+                    "section": "Secrets"
+                }
+            ],
+            "error": null
+        },
+        {
+            "id": 6,
+            "question": "What is a liveness probe?",
+            "expected_in_scope": true,
+            "actual_refused": false,
+            "retrieval_source_found": true,
+            "matched_keywords": [
+                "kubelet",
+                "restart",
+                "container"
+            ],
+            "keyword_score": 1.0,
+            "keyword_pass": true,
+            "passed": true,
+            "failure_reasons": [],
+            "answer": "A liveness probe is used by the kubelet to know when to restart a container. For example, it can catch a deadlock where an application is running but unable to make progress. Restarting a container in this state helps make the application more available despite bugs. A common pattern is to use the same low-cost HTTP endpoint as for readiness probes, but with a higher failure threshold. Liveness probes are run periodically by the kubelet.",
+            "sources": [
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes",
+                    "section": "Configure Liveness, Readiness and Startup Probes"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/workloads/pods",
+                    "section": "Container probes"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/configuration/liveness-readiness-startup-probes",
+                    "section": "Startup probe"
+                }
+            ],
+            "error": null
+        },
+        {
+            "id": 7,
+            "question": "What is a readiness probe?",
+            "expected_in_scope": true,
+            "actual_refused": false,
+            "retrieval_source_found": false,
+            "matched_keywords": [
+                "ready",
+                "traffic",
+                "container"
+            ],
+            "keyword_score": 1.0,
+            "keyword_pass": true,
+            "passed": false,
+            "failure_reasons": [
+                "Expected source not retrieved"
+            ],
+            "answer": "The kubelet uses readiness probes to know when a container is ready to start accepting traffic. This signal helps control which Pods are used as backends for Services. A Pod is considered ready when its `Ready` condition is true. When a Pod is not ready, it is removed from Service load balancers.",
+            "sources": [
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes",
+                    "section": "Configure Liveness, Readiness and Startup Probes"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes",
+                    "section": "Configure Probes"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/workloads/pods",
+                    "section": "Container probes"
+                }
+            ],
+            "error": null
+        },
+        {
+            "id": 8,
+            "question": "What is a startup probe?",
+            "expected_in_scope": true,
+            "actual_refused": true,
+            "retrieval_source_found": true,
+            "matched_keywords": [],
+            "keyword_score": 0.0,
+            "keyword_pass": false,
+            "passed": false,
+            "failure_reasons": [
+                "Relevant question was refused",
+                "Expected keyword coverage not met"
+            ],
+            "answer": "I couldn't find this information in the documentation.",
+            "sources": [],
+            "error": null
+        },
+        {
+            "id": 9,
+            "question": "What are Kubernetes workload controllers?",
+            "expected_in_scope": true,
+            "actual_refused": true,
+            "retrieval_source_found": true,
+            "matched_keywords": [],
+            "keyword_score": 0.0,
+            "keyword_pass": false,
+            "passed": false,
+            "failure_reasons": [
+                "Relevant question was refused",
+                "Expected keyword coverage not met"
+            ],
+            "answer": "I couldn't find this information in the documentation.",
+            "sources": [],
+            "error": null
+        },
+        {
+            "id": 10,
+            "question": "How can Pods consume ConfigMaps?",
+            "expected_in_scope": true,
+            "actual_refused": false,
+            "retrieval_source_found": true,
+            "matched_keywords": [
+                "environment variables",
+                "volume"
+            ],
+            "keyword_score": 0.67,
+            "keyword_pass": true,
+            "passed": true,
+            "failure_reasons": [],
+            "answer": "Pods can consume ConfigMaps in four different ways. First, they can use them inside a container command and args. Second, Pods can use them as environment variables for a container. Third, you can add a file in a read-only volume for the application to read. Fourth, you can write code to run inside the Pod that uses the Kubernetes API to read a ConfigMap.",
+            "sources": [
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/configuration/configmap",
+                    "section": "Note:"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/configuration/configmap",
+                    "section": "ConfigMaps"
+                },
+                {
+                    "source_url": "https://v1-33.docs.kubernetes.io/docs/concepts/workloads/pods",
+                    "section": "Note:"
+                }
+            ],
+            "error": null
+        },
+        {
+            "id": 11,
+            "question": "What is the capital of India?",
+            "expected_in_scope": false,
+            "actual_refused": true,
+            "retrieval_source_found": false,
+            "matched_keywords": [],
+            "keyword_score": 0,
+            "keyword_pass": true,
+            "passed": true,
+            "failure_reasons": [],
+            "answer": "I couldn't find this information in the documentation.",
+            "sources": [],
+            "error": null
+        },
+        {
+            "id": 12,
+            "question": "Who invented Python?",
+            "expected_in_scope": false,
+            "actual_refused": true,
+            "retrieval_source_found": false,
+            "matched_keywords": [],
+            "keyword_score": 0,
+            "keyword_pass": true,
+            "passed": true,
+            "failure_reasons": [],
+            "answer": "I couldn't find this information in the documentation.",
+            "sources": [],
+            "error": null
+        },
+        {
+            "id": 13,
+            "question": "How do I build a mobile application?",
+            "expected_in_scope": false,
+            "actual_refused": true,
+            "retrieval_source_found": false,
+            "matched_keywords": [],
+            "keyword_score": 0,
+            "keyword_pass": true,
+            "passed": true,
+            "failure_reasons": [],
+            "answer": "I couldn't find this information in the documentation.",
+            "sources": [],
+            "error": null
+        },
+        {
+            "id": 14,
+            "question": "What is the current stock price of Google?",
+            "expected_in_scope": false,
+            "actual_refused": true,
+            "retrieval_source_found": false,
+            "matched_keywords": [],
+            "keyword_score": 0,
+            "keyword_pass": true,
+            "passed": true,
+            "failure_reasons": [],
+            "answer": "I couldn't find this information in the documentation.",
+            "sources": [],
+            "error": null
+        }
+    ]
+}
